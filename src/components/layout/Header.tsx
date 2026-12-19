@@ -48,7 +48,7 @@ export function Header({ locale }: HeaderProps) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border-subtle bg-surface-base/95">
-      <Container className="flex h-20 items-center justify-between gap-6">
+      <Container className="flex h-22 items-center justify-between gap-6">
         <Link
           href="/"
           className="flex shrink-0 items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-bronze"
@@ -59,7 +59,7 @@ export function Header({ locale }: HeaderProps) {
             width={852}
             height={304}
             priority
-            className="h-11 w-auto"
+            className="h-14 w-auto"
           />
         </Link>
 

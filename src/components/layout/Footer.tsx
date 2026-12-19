@@ -24,7 +24,7 @@ export function Footer({ company }: FooterProps) {
               alt={company.shortName}
               width={852}
               height={304}
-              className="h-14 w-auto"
+              className="h-20 w-auto"
             />
             <p className="mt-5 max-w-md text-sm leading-relaxed text-surface-base/75">
               {tFooter('tagline')}
