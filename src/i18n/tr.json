@@ -111,5 +111,115 @@
       "industrial": "Endüstriyel Yapılar",
       "foreign-trade": "Dış Ticaret"
     }
+  },
+  "corporate": {
+    "eyebrow": "Kurumsal",
+    "title": "Mühendislik disipliniyle inşa edilen kurumsal güven",
+    "description": "Yapısal dayanım, saha güvenliği ve şeffaf proje yönetişimiyle kalıcı eserler üretiyoruz.",
+    "overviewHeading": "Hakkımızda",
+    "overviewBody": "HAND İnşaat Mühendislik, endüstriyel tesisler, üst yapı taahhüt projeleri ve uluslararası malzeme tedariki alanlarında faaliyet gösteren İstanbul merkezli bir mühendislik şirketidir. Tasarım koordinasyonundan saha teslimine kadar tüm süreçleri ölçülebilir kalite standartlarıyla yürütür.",
+    "identityHeading": "Resmi Şirket Künyesi",
+    "legalNameLabel": "Ticari Unvan",
+    "addressLabel": "Merkez Adres",
+    "cityLabel": "İl",
+    "foundedLabel": "Kuruluş Yılı",
+    "taxOfficeLabel": "Vergi Dairesi",
+    "taxNumberLabel": "VKN"
+  },
+  "servicesPage": {
+    "eyebrow": "Faaliyet Alanları",
+    "title": "Uçtan uca mühendislik, taahhüt ve tedarik",
+    "description": "Her disiplini proje hedefleri ve uluslararası teknik standartlarla uyumlu biçimde yönetiyoruz."
+  },
+  "foreignTradePage": {
+    "eyebrow": "Dış Ticaret",
+    "title": "Uluslararası tedarik ve ihracat koordinasyonu",
+    "description": "Avrupa, Balkanlar ve Orta Doğu pazarlarında güvenilir üretici ağı ve zamanında sevkiyat yönetimi.",
+    "processHeading": "Tedarik Süreç Akışı",
+    "steps": [
+      {
+        "title": "Teknik Şartname ve Analiz",
+        "description": "Proje gereksinimlerinin, kalite normlarının ve teslim takviminin netleştirilmesi."
+      },
+      {
+        "title": "Üretici Seçimi ve Denetim",
+        "description": "Onaylı tedarikçi havuzundan fiyat, kapasite ve kalite uyumluluk değerlendirmesi."
+      },
+      {
+        "title": "Gümrük ve Lojistik Planlama",
+        "description": "Uluslararası nakliye, sigorta, gümrükleme ve saha teslim koordinasyonu."
+      }
+    ]
+  },
+  "projectsPage": {
+    "eyebrow": "Projeler Arşivi",
+    "title": "Seçilmiş mühendislik ve yapı referansları",
+    "description": "Endüstriyel yapılar, taahhüt, mühendislik ve uluslararası tedarik kapsamındaki referans projelerimizi kategoriye göre inceleyebilirsiniz.",
+    "allCategories": "Tümü",
+    "emptyState": "Seçilen kategoride kayıtlı proje bulunamadı.",
+    "backToArchive": "Tüm Projelere Dön",
+    "specsHeading": "Proje Künyesi",
+    "locationLabel": "Konum",
+    "yearLabel": "Tamamlanma Yılı",
+    "areaLabel": "Toplam Alan",
+    "clientLabel": "İşveren",
+    "categoryLabel": "Kategori",
+    "galleryHeading": "Proje Görselleri"
+  },
+  "contactPage": {
+    "eyebrow": "İletişim",
+    "title": "Projeleriniz için bizimle iletişime geçin",
+    "description": "Teklif talepleriniz, teknik sorularınız veya iş birliği önerileriniz için aşağıdaki formu doldurabilir ya da merkez ofisimize ulaşabilirsiniz.",
+    "officeHeading": "Merkez Ofis",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-posta",
+    "addressLabel": "Adres",
+    "form": {
+      "heading": "Teklif ve İletişim Formu",
+      "nameLabel": "Ad Soyad",
+      "namePlaceholder": "Adınız ve soyadınız",
+      "companyLabel": "Kurum / Firma (Opsiyonel)",
+      "companyPlaceholder": "Firma adı",
+      "emailLabel": "Kurumsal E-posta",
+      "emailPlaceholder": "ornek@firma.com",
+      "phoneLabel": "Telefon (Opsiyonel)",
+      "phonePlaceholder": "+90 5xx xxx xx xx",
+      "subjectLabel": "Konu",
+      "subjectPlaceholder": "Proje teklifi, tedarik talebi vb.",
+      "messageLabel": "Mesajınız",
+      "messagePlaceholder": "Proje kapsamı, konum ve tahmini takvim bilgilerinizi paylaşabilirsiniz.",
+      "consentLabel": "Kişisel verilerimin iletişim talebimin yanıtlanması amacıyla KVKK kapsamında işlenmesini onaylıyorum.",
+      "submit": "Talebi Gönder",
+      "submitting": "Gönderiliyor...",
+      "successMessage": "Mesajınız alındı. Ekibimiz en kısa sürede sizinle iletişime geçecektir.",
+      "previewNotice": "Önizleme modu: E-posta servisi yapılandırılmadığında form doğrulaması başarıyla tamamlanır ancak gerçek e-posta gönderilmez.",
+      "errorMessage": "Mesajınız gönderilirken bir hata oluştu. Lütfen bilgilerinizi kontrol edip tekrar deneyin.",
+      "errors": {
+        "name": "Lütfen en az 2 karakterlik ad soyad girin.",
+        "email": "Lütfen geçerli bir e-posta adresi girin.",
+        "subject": "Lütfen en az 3 karakterlik bir konu girin.",
+        "message": "Lütfen en az 10 karakterlik bir mesaj yazın.",
+        "consent": "Devam etmek için KVKK onay kutusunu işaretlemelisiniz."
+      }
+    }
+  },
+  "legalPage": {
+    "eyebrow": "KVKK ve Yasal Bilgiler",
+    "title": "Kişisel verilerin korunması ve şirket künyesi",
+    "description": "Bu metin, kurumsal web sitemizde paylaşılan resmi bilgileri ve veri işleme ilkelerini özetler.",
+    "sections": [
+      {
+        "heading": "Veri Sorumlusu",
+        "body": "6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu HAND İNŞ. MÜHENDİSLİK DIŞ TİC.LTD.ŞTİ'dir."
+      },
+      {
+        "heading": "İşlenen Veriler ve Amaç",
+        "body": "İletişim formu aracılığıyla ilettiğiniz ad, kurum, e-posta, telefon ve mesaj bilgileri yalnızca talebinizin değerlendirilmesi ve size dönüş yapılması amacıyla işlenir."
+      },
+      {
+        "heading": "Çerez Politikası",
+        "body": "Bu sitede izinsiz reklam veya üçüncü taraf takip çerezi kullanılmaz. Yalnızca sitenin temel dil ve güvenlik işlevleri için zorunlu teknik veriler tutulur."
+      }
+    ]
   }
 }

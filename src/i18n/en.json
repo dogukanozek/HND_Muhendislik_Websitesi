@@ -111,5 +111,115 @@
       "industrial": "Industrial",
       "foreign-trade": "Foreign Trade"
     }
+  },
+  "corporate": {
+    "eyebrow": "Corporate",
+    "title": "Institutional trust built through engineering discipline",
+    "description": "We deliver enduring structures anchored in structural resilience, site safety, and transparent governance.",
+    "overviewHeading": "About Us",
+    "overviewBody": "HAND Construction & Engineering is an Istanbul-based engineering company operating across industrial facilities, superstructure contracting, and international material procurement. From design coordination to final handover, every phase follows measurable quality standards.",
+    "identityHeading": "Official Company Registry",
+    "legalNameLabel": "Legal Name",
+    "addressLabel": "Headquarters Address",
+    "cityLabel": "City",
+    "foundedLabel": "Founded",
+    "taxOfficeLabel": "Tax Office",
+    "taxNumberLabel": "Tax ID"
+  },
+  "servicesPage": {
+    "eyebrow": "Services",
+    "title": "End-to-end engineering, contracting, and procurement",
+    "description": "Every discipline is executed in strict alignment with project objectives and international standards."
+  },
+  "foreignTradePage": {
+    "eyebrow": "Foreign Trade",
+    "title": "International procurement and export coordination",
+    "description": "Reliable manufacturer networks and on-time shipment governance across Europe, the Balkans, and the Middle East.",
+    "processHeading": "Procurement Workflow",
+    "steps": [
+      {
+        "title": "Technical Specification & Analysis",
+        "description": "Defining project requirements, quality norms, and delivery milestones."
+      },
+      {
+        "title": "Manufacturer Selection & Audit",
+        "description": "Evaluating approved suppliers on pricing, capacity, and technical compliance."
+      },
+      {
+        "title": "Customs & Logistics Planning",
+        "description": "Coordinating international freight, insurance, customs clearance, and site delivery."
+      }
+    ]
+  },
+  "projectsPage": {
+    "eyebrow": "Projects Archive",
+    "title": "Selected engineering and construction references",
+    "description": "Filter our reference portfolio across industrial structures, contracting, engineering, and international procurement.",
+    "allCategories": "All",
+    "emptyState": "No projects found in the selected category.",
+    "backToArchive": "Back to All Projects",
+    "specsHeading": "Project Specifications",
+    "locationLabel": "Location",
+    "yearLabel": "Completion Year",
+    "areaLabel": "Total Area",
+    "clientLabel": "Client",
+    "categoryLabel": "Category",
+    "galleryHeading": "Project Gallery"
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "title": "Connect with our engineering team",
+    "description": "Submit your proposal request, technical inquiry, or partnership message below, or reach our Istanbul headquarters directly.",
+    "officeHeading": "Headquarters",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "form": {
+      "heading": "Proposal & Contact Form",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Your full name",
+      "companyLabel": "Company (Optional)",
+      "companyPlaceholder": "Company name",
+      "emailLabel": "Business Email",
+      "emailPlaceholder": "name@company.com",
+      "phoneLabel": "Phone (Optional)",
+      "phonePlaceholder": "+90 5xx xxx xx xx",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Proposal request, procurement inquiry, etc.",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Share your project scope, location, and estimated schedule.",
+      "consentLabel": "I consent to the processing of my personal data solely to respond to my inquiry.",
+      "submit": "Send Inquiry",
+      "submitting": "Sending...",
+      "successMessage": "Your message has been received. Our team will respond shortly.",
+      "previewNotice": "Preview mode: When email credentials are not configured, validation succeeds without dispatching an external email.",
+      "errorMessage": "An error occurred while sending your message. Please verify your details and try again.",
+      "errors": {
+        "name": "Please enter at least 2 characters for your name.",
+        "email": "Please enter a valid email address.",
+        "subject": "Please enter a subject of at least 3 characters.",
+        "message": "Please enter a message of at least 10 characters.",
+        "consent": "Please check the consent box to proceed."
+      }
+    }
+  },
+  "legalPage": {
+    "eyebrow": "Privacy & Legal",
+    "title": "Data protection notice and company registry",
+    "description": "This notice summarizes official corporate details and our privacy principles for this website.",
+    "sections": [
+      {
+        "heading": "Data Controller",
+        "body": "Under Law No. 6698 on the Protection of Personal Data (KVKK), the data controller is HAND İNŞ. MÜHENDİSLİK DIŞ TİC.LTD.ŞTİ."
+      },
+      {
+        "heading": "Data Collected & Purpose",
+        "body": "Name, company, email, phone, and message details submitted via the contact form are processed strictly to evaluate and respond to your inquiry."
+      },
+      {
+        "heading": "Cookie Policy",
+        "body": "This website uses no advertising or intrusive third-party tracking cookies. Only essential technical data required for language routing and security is stored."
+      }
+    ]
   }
 }
