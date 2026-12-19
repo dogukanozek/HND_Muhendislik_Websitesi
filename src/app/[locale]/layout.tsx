@@ -7,6 +7,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 import { SampleBanner } from '@/components/layout/SampleBanner';
+import { SmoothScroll } from '@/components/motion/SmoothScroll';
 import { routing, type Locale } from '@/i18n/routing';
 import { getCompanyInfo, hasSampleContent } from '@/lib/content';
 import '@/app/globals.css';
@@ -81,9 +82,11 @@ export default async function LocaleLayout({
           </a>
           <SampleBanner visible={showSampleBanner} label={tCommon('sampleBanner')} />
           <Header locale={locale} />
-          <main id="main-content" className="flex-1">
-            {children}
-          </main>
+          <SmoothScroll>
+            <main id="main-content" className="flex-1">
+              {children}
+            </main>
+          </SmoothScroll>
           <Footer company={company} />
         </NextIntlClientProvider>
       </body>

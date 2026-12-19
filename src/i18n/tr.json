@@ -32,11 +32,84 @@
     "tagline": "Mühendislik disiplini, yapısal kalite ve uluslararası tedarik gücüyle kalıcı değerler üretiyoruz."
   },
   "home": {
-    "eyebrow": "Kurumsal İnşaat ve Mühendislik",
-    "heading": "Zamansız yapılar ve disiplinli mühendislik çözümleri",
-    "summary": "HAND İnşaat Mühendislik; endüstriyel tesisler, mekanik taahhüt ve dış ticaret tedarik zincirinde yüksek güven standardıyla hizmet verir.",
-    "primaryCta": "Projeleri İncele",
-    "secondaryCta": "Kurumsal Profil",
-    "statusNote": "Tasarım sistemi ve veri katmanı hazır. Ana sayfa bölüm modülleri Faz 3'te eklenecektir."
+    "hero": {
+      "slides": [
+        {
+          "eyebrow": "İnşaat ve Mühendislik",
+          "heading": "Zamansız yapılar, disiplinli mühendislik çözümleri",
+          "summary": "Endüstriyel tesisler, yüksek açıklıklı yapılar ve anahtar teslim taahhüt projelerinde güvenilir kurumsal ortak."
+        },
+        {
+          "eyebrow": "Endüstriyel Taahhüt",
+          "heading": "Üretim ve lojistik altyapılarında yüksek dayanım",
+          "summary": "Saha güvenliği, takvim disiplini ve teknik standartlara tam uyumla ölçeklenebilir tesisler teslim ediyoruz."
+        },
+        {
+          "eyebrow": "Uluslararası Tedarik",
+          "heading": "Sınır aşan malzeme ve ekipman tedarik gücü",
+          "summary": "Yapı malzemeleri ve mekanik sistemlerde küresel üretici ağımızı proje takviminizle uyumlu yönetiyoruz."
+        }
+      ],
+      "primaryCta": "Projeleri İncele",
+      "secondaryCta": "Kurumsal Profil",
+      "previousSlide": "Önceki slayt",
+      "nextSlide": "Sonraki slayt",
+      "scrollLabel": "Keşfet"
+    },
+    "stats": {
+      "experience": "Yıllık Tecrübe",
+      "completedProjects": "Tamamlanan Proje",
+      "totalArea": "Toplam İnşaat Alanı (m²)",
+      "countries": "Hizmet Verilen Ülke"
+    },
+    "about": {
+      "eyebrow": "Kurumsal Yaklaşım",
+      "heading": "Kalıcı yapısal değer, ölçülebilir mühendislik kalitesi",
+      "body": "HAND İnşaat Mühendislik olarak üst yapı, mekanik taahhüt ve dış ticaret süreçlerini tek bir sorumluluk disiplini altında yürütüyoruz. Her projede teknik doğruluk, şeffaf bütçe yönetimi ve zamanında teslim önceliğimizdir.",
+      "principles": [
+        {
+          "title": "Teknik Disiplin",
+          "description": "Ulusal ve uluslararası yapı standartlarına uygun tasarım ve saha kontrolü."
+        },
+        {
+          "title": "Zamanında Teslim",
+          "description": "Ölçülebilir iş programı yönetimi ve düzenli ilerleme raporlaması."
+        },
+        {
+          "title": "Sürdürülebilir Kalite",
+          "description": "Uzun ömürlü malzeme seçimi ve enerji verimli mekanik sistem entegrasyonu."
+        }
+      ],
+      "cta": "Kurumsal Profilimiz"
+    },
+    "services": {
+      "eyebrow": "Faaliyet Alanları",
+      "heading": "Dört ana disiplinde bütüncül çözüm",
+      "cta": "Tüm Faaliyet Alanları"
+    },
+    "featuredProjects": {
+      "eyebrow": "İmza Projeler",
+      "heading": "Seçilmiş mühendislik ve yapı referansları",
+      "cta": "Tüm Projeleri Gör",
+      "viewDetail": "Detayları İncele"
+    },
+    "foreignTrade": {
+      "eyebrow": "Dış Ticaret Ağı",
+      "heading": "İstanbul merkezli uluslararası tedarik ve ihracat koordinasyonu",
+      "summary": "Avrupa, Balkanlar ve Orta Doğu ekseninde yapı malzemeleri, çelik konstrüksiyon bileşenleri ve endüstriyel ekipman tedarikini güvenle yönetiyoruz.",
+      "hubLabel": "Merkez: İstanbul",
+      "regions": [
+        { "label": "Avrupa Birliği", "detail": "Çelik, cephe ve mekanik sistem tedariki" },
+        { "label": "Balkanlar", "detail": "Proje bazlı malzeme ve saha lojistiği" },
+        { "label": "Orta Doğu & Kafkasya", "detail": "Endüstriyel ekipman ihracat koordinasyonu" }
+      ],
+      "cta": "Dış Ticaret Operasyonları"
+    },
+    "categories": {
+      "construction": "İnşaat ve Taahhüt",
+      "engineering": "Mühendislik",
+      "industrial": "Endüstriyel Yapılar",
+      "foreign-trade": "Dış Ticaret"
+    }
   }
 }

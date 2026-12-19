@@ -32,11 +32,84 @@
     "tagline": "Delivering enduring value through engineering discipline, structural quality, and international supply strength."
   },
   "home": {
-    "eyebrow": "Corporate Construction & Engineering",
-    "heading": "Timeless structures and disciplined engineering solutions",
-    "summary": "HAND Construction & Engineering serves industrial facilities, mechanical contracting, and international procurement with unwavering reliability.",
-    "primaryCta": "Explore Projects",
-    "secondaryCta": "Corporate Profile",
-    "statusNote": "Design system and data layer are ready. Homepage section modules will be added in Phase 3."
+    "hero": {
+      "slides": [
+        {
+          "eyebrow": "Construction & Engineering",
+          "heading": "Timeless structures, disciplined engineering solutions",
+          "summary": "A dependable corporate partner for industrial facilities, wide-span structures, and turnkey contracting."
+        },
+        {
+          "eyebrow": "Industrial Contracting",
+          "heading": "High-resilience production and logistics infrastructure",
+          "summary": "We deliver scalable facilities with strict site safety, schedule discipline, and technical compliance."
+        },
+        {
+          "eyebrow": "International Procurement",
+          "heading": "Cross-border materials and equipment supply",
+          "summary": "We coordinate global manufacturers and technical logistics in lockstep with your project schedule."
+        }
+      ],
+      "primaryCta": "Explore Projects",
+      "secondaryCta": "Corporate Profile",
+      "previousSlide": "Previous slide",
+      "nextSlide": "Next slide",
+      "scrollLabel": "Explore"
+    },
+    "stats": {
+      "experience": "Years of Experience",
+      "completedProjects": "Completed Projects",
+      "totalArea": "Total Built Area (m²)",
+      "countries": "Countries Served"
+    },
+    "about": {
+      "eyebrow": "Corporate Approach",
+      "heading": "Enduring structural value, measurable engineering quality",
+      "body": "At HAND Construction & Engineering, we manage superstructure works, mechanical contracting, and foreign trade procurement under a single disciplined mandate. Technical accuracy, transparent budgeting, and punctual delivery guide every engagement.",
+      "principles": [
+        {
+          "title": "Technical Discipline",
+          "description": "Design and site inspection aligned with national and international building standards."
+        },
+        {
+          "title": "On-Schedule Delivery",
+          "description": "Measurable master schedule governance and transparent progress reporting."
+        },
+        {
+          "title": "Sustainable Quality",
+          "description": "Durable material selection and energy-efficient mechanical system integration."
+        }
+      ],
+      "cta": "Corporate Profile"
+    },
+    "services": {
+      "eyebrow": "Areas of Expertise",
+      "heading": "Integrated solutions across four core disciplines",
+      "cta": "All Services"
+    },
+    "featuredProjects": {
+      "eyebrow": "Signature Projects",
+      "heading": "Selected engineering and construction references",
+      "cta": "View All Projects",
+      "viewDetail": "View Details"
+    },
+    "foreignTrade": {
+      "eyebrow": "Foreign Trade Network",
+      "heading": "Istanbul-based international procurement and export coordination",
+      "summary": "Across Europe, the Balkans, and the Middle East, we coordinate reliable sourcing of building materials, structural steel components, and industrial equipment.",
+      "hubLabel": "Headquarters: Istanbul",
+      "regions": [
+        { "label": "European Union", "detail": "Structural steel, facade, and mechanical sourcing" },
+        { "label": "Balkans", "detail": "Project-based materials and site logistics" },
+        { "label": "Middle East & Caucasus", "detail": "Industrial equipment export coordination" }
+      ],
+      "cta": "Foreign Trade Operations"
+    },
+    "categories": {
+      "construction": "Construction",
+      "engineering": "Engineering",
+      "industrial": "Industrial",
+      "foreign-trade": "Foreign Trade"
+    }
   }
 }
