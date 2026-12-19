@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { getCompanyInfo } from '@/lib/content';
 import {
   buildAbsoluteUrl,
+  buildBreadcrumbJsonLd,
   buildHreflangAlternates,
   buildOrganizationJsonLd,
 } from '@/lib/seo';
@@ -42,5 +43,18 @@ describe('seo helpers', () => {
     expect(jsonLd['@type']).toBe('Organization');
     expect(jsonLd.name).toBe(company.legalName);
     expect(jsonLd.address.addressCountry).toBe('TR');
+  });
+
+  it('builds valid BreadcrumbList JSON-LD metadata', () => {
+    const breadcrumb = buildBreadcrumbJsonLd([
+      { name: 'Home', url: 'https://hand.example.com/en' },
+      { name: 'Projects', url: 'https://hand.example.com/en/projects' },
+    ]);
+
+    expect(breadcrumb['@context']).toBe('https://schema.org');
+    expect(breadcrumb['@type']).toBe('BreadcrumbList');
+    expect(breadcrumb.itemListElement).toHaveLength(2);
+    expect(breadcrumb.itemListElement[0]!.position).toBe(1);
+    expect(breadcrumb.itemListElement[1]!.position).toBe(2);
   });
 });

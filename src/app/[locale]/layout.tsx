@@ -10,6 +10,7 @@ import { SampleBanner } from '@/components/layout/SampleBanner';
 import { SmoothScroll } from '@/components/motion/SmoothScroll';
 import { routing, type Locale } from '@/i18n/routing';
 import { getCompanyInfo, hasSampleContent } from '@/lib/content';
+import { buildOrganizationJsonLd } from '@/lib/seo';
 import '@/app/globals.css';
 
 const inter = Inter({
@@ -70,9 +71,15 @@ export default async function LocaleLayout({
     hasSampleContent(),
   ]);
 
+  const organizationJsonLd = buildOrganizationJsonLd(company);
+
   return (
     <html lang={locale} className={`${inter.variable} ${sourceSerif4.variable}`}>
       <body className="flex min-h-screen flex-col bg-surface-base text-text-primary">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
         <NextIntlClientProvider messages={messages}>
           <a
             href="#main-content"
