@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "title": "HAND Construction & Engineering",
+    "description": "Your reliable corporate partner in industrial structures, engineering contracting, and international procurement."
+  },
+  "common": {
+    "brandName": "HAND Construction & Engineering",
+    "brandShort": "HAND",
+    "requestQuote": "Request a Quote",
+    "sampleBanner": "Sample Content — Preview Release",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageSwitcherLabel": "Language selection",
+    "skipToContent": "Skip to main content",
+    "allRightsReserved": "All rights reserved."
+  },
+  "nav": {
+    "corporate": "Corporate",
+    "services": "Services",
+    "projects": "Projects",
+    "foreignTrade": "Foreign Trade",
+    "contact": "Contact"
+  },
+  "footer": {
+    "navigationHeading": "Corporate",
+    "legalHeading": "Legal",
+    "contactHeading": "Contact",
+    "privacy": "Privacy & Data Notice",
+    "cookies": "Cookie Policy",
+    "taxOfficeLabel": "Tax Office",
+    "taxNumberLabel": "Tax ID",
+    "tagline": "Delivering enduring value through engineering discipline, structural quality, and international supply strength."
+  },
+  "home": {
+    "eyebrow": "Corporate Construction & Engineering",
+    "heading": "Timeless structures and disciplined engineering solutions",
+    "summary": "HAND Construction & Engineering serves industrial facilities, mechanical contracting, and international procurement with unwavering reliability.",
+    "primaryCta": "Explore Projects",
+    "secondaryCta": "Corporate Profile",
+    "statusNote": "Design system and data layer are ready. Homepage section modules will be added in Phase 3."
+  }
+}

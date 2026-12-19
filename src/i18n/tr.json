@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "title": "HAND İnşaat Mühendislik",
+    "description": "Endüstriyel yapılar, mühendislik taahhüdü ve uluslararası tedarik alanında güvenilir kurumsal çözüm ortağınız."
+  },
+  "common": {
+    "brandName": "HAND İnşaat Mühendislik",
+    "brandShort": "HAND",
+    "requestQuote": "Teklif Al",
+    "sampleBanner": "Temsili İçerik — Önizleme Sürümü",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "languageSwitcherLabel": "Dil seçimi",
+    "skipToContent": "Ana içeriğe geç",
+    "allRightsReserved": "Tüm hakları saklıdır."
+  },
+  "nav": {
+    "corporate": "Kurumsal",
+    "services": "Faaliyet Alanları",
+    "projects": "Projeler",
+    "foreignTrade": "Dış Ticaret",
+    "contact": "İletişim"
+  },
+  "footer": {
+    "navigationHeading": "Kurumsal",
+    "legalHeading": "Yasal",
+    "contactHeading": "İletişim",
+    "privacy": "KVKK / Gizlilik",
+    "cookies": "Çerez Politikası",
+    "taxOfficeLabel": "Vergi Dairesi",
+    "taxNumberLabel": "VKN",
+    "tagline": "Mühendislik disiplini, yapısal kalite ve uluslararası tedarik gücüyle kalıcı değerler üretiyoruz."
+  },
+  "home": {
+    "eyebrow": "Kurumsal İnşaat ve Mühendislik",
+    "heading": "Zamansız yapılar ve disiplinli mühendislik çözümleri",
+    "summary": "HAND İnşaat Mühendislik; endüstriyel tesisler, mekanik taahhüt ve dış ticaret tedarik zincirinde yüksek güven standardıyla hizmet verir.",
+    "primaryCta": "Projeleri İncele",
+    "secondaryCta": "Kurumsal Profil",
+    "statusNote": "Tasarım sistemi ve veri katmanı hazır. Ana sayfa bölüm modülleri Faz 3'te eklenecektir."
+  }
+}
