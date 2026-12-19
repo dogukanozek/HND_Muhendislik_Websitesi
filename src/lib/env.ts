@@ -19,7 +19,7 @@ export function getEnv(source: NodeJS.ProcessEnv = process.env): AppEnv {
 }
 
 export function isStrictNoSample(source: NodeJS.ProcessEnv = process.env): boolean {
-  return source.STRICT_NO_SAMPLE === 'true' || source.VERCEL_ENV === 'production';
+  return source.STRICT_NO_SAMPLE === 'true';
 }
 
 export function getSiteUrl(source: NodeJS.ProcessEnv = process.env): string {

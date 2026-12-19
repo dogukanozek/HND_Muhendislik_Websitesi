@@ -56,11 +56,17 @@ describe('content adapter', () => {
     await expect(getServices(strictEnv)).rejects.toThrow(SampleContentError);
   });
 
-  it('throws SampleContentError when VERCEL_ENV=production', async () => {
-    const prodEnv: NodeJS.ProcessEnv = { NODE_ENV: 'production', VERCEL_ENV: 'production' };
+  it('allows sample content on VERCEL_ENV=production unless STRICT_NO_SAMPLE=true', async () => {
+    const vercelDemoEnv: NodeJS.ProcessEnv = { NODE_ENV: 'production', VERCEL_ENV: 'production' };
+    await expect(hasSampleContent(vercelDemoEnv)).resolves.toBe(true);
 
-    await expect(getCompanyInfo(prodEnv)).rejects.toThrow(SampleContentError);
-    await expect(getProjects(prodEnv)).rejects.toThrow(SampleContentError);
+    const vercelStrictEnv: NodeJS.ProcessEnv = {
+      NODE_ENV: 'production',
+      VERCEL_ENV: 'production',
+      STRICT_NO_SAMPLE: 'true',
+    };
+    await expect(getCompanyInfo(vercelStrictEnv)).rejects.toThrow(SampleContentError);
+    await expect(getProjects(vercelStrictEnv)).rejects.toThrow(SampleContentError);
   });
 
   it('reports sample content presence accurately in preview mode', async () => {
