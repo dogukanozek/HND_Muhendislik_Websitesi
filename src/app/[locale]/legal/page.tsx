@@ -82,18 +82,6 @@ export default async function LegalPage({
                 </dt>
                 <dd className="mt-1 text-brand-navy">{company.address}</dd>
               </div>
-              <div>
-                <dt className="text-[11px] font-medium tracking-[0.14em] text-text-muted uppercase">
-                  {tCorp('taxOfficeLabel')}
-                </dt>
-                <dd className="mt-1 text-brand-navy">{company.taxOffice}</dd>
-              </div>
-              <div>
-                <dt className="text-[11px] font-medium tracking-[0.14em] text-text-muted uppercase">
-                  {tCorp('taxNumberLabel')}
-                </dt>
-                <dd className="mt-1 text-brand-navy tabular-nums">{company.taxNumber}</dd>
-              </div>
             </dl>
           </div>
         </Container>

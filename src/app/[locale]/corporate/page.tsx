@@ -42,8 +42,6 @@ export default async function CorporatePage({
     { label: t('addressLabel'), value: company.address },
     { label: t('cityLabel'), value: company.city },
     { label: t('foundedLabel'), value: String(company.foundedYear) },
-    { label: t('taxOfficeLabel'), value: company.taxOffice },
-    { label: t('taxNumberLabel'), value: company.taxNumber },
   ];
 
   return (
