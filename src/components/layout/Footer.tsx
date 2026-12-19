@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import type { CompanyInfo } from '@/lib/schemas';
@@ -18,10 +19,14 @@ export function Footer({ company }: FooterProps) {
       <Container className="py-16">
         <div className="grid grid-cols-1 gap-12 border-b border-surface-base/15 pb-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="font-serif text-2xl font-semibold tracking-tight text-surface-base">
-              {company.shortName}
-            </p>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-surface-base/75">
+            <Image
+              src="/images/brand/hand-logo-light.png"
+              alt={company.shortName}
+              width={852}
+              height={304}
+              className="h-14 w-auto"
+            />
+            <p className="mt-5 max-w-md text-sm leading-relaxed text-surface-base/75">
               {tFooter('tagline')}
             </p>
             <p className="mt-6 text-xs font-medium tracking-wide text-accent-bronze uppercase">

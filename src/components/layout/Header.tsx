@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Image from 'next/image';
 import { Menu, X } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
@@ -50,14 +51,16 @@ export function Header({ locale }: HeaderProps) {
       <Container className="flex h-20 items-center justify-between gap-6">
         <Link
           href="/"
-          className="flex shrink-0 items-baseline gap-2.5 text-brand-navy focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-bronze"
+          className="flex shrink-0 items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-bronze"
         >
-          <span className="font-serif text-2xl font-semibold tracking-tight">
-            {tCommon('brandShort')}
-          </span>
-          <span className="hidden text-[11px] font-medium tracking-[0.18em] text-text-muted uppercase sm:inline">
-            Mühendislik
-          </span>
+          <Image
+            src="/images/brand/hand-logo-dark.png"
+            alt={tCommon('brandName')}
+            width={852}
+            height={304}
+            priority
+            className="h-11 w-auto"
+          />
         </Link>
 
         <nav
