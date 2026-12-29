@@ -25,5 +25,7 @@ yarn-error.log*
 next-env.d.ts
 
 # Raw media kept out of git
+assets/raw/
 *.mp4
 *.mov
+!public/videos/media/*.mp4

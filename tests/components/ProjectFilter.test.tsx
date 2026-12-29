@@ -50,7 +50,7 @@ describe('ProjectGrid and ProjectFilter', () => {
 
     await user.click(screen.getByRole('tab', { name: 'Foreign Trade' }));
     expect(screen.getAllByRole('article')).toHaveLength(1);
-    expect(screen.getByText('European Building Materials Supply Program')).toBeInTheDocument();
+    expect(screen.getByText('International Mechanical Equipment Procurement')).toBeInTheDocument();
 
     await user.click(screen.getByRole('tab', { name: 'All' }));
     expect(screen.getAllByRole('article')).toHaveLength(projects.length);

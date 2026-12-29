@@ -47,6 +47,8 @@ describe('FeaturedProjects', () => {
     const articles = screen.getAllByRole('article');
     expect(articles).toHaveLength(projects.length);
     expect(articles.length).toBeLessThanOrEqual(4);
-    expect(screen.getByText('Marmara Logistics Distribution Hub')).toBeInTheDocument();
+    expect(
+      screen.getByText('Multi-Unit Cascade Boiler Room & Gas Infrastructure'),
+    ).toBeInTheDocument();
   });
 });

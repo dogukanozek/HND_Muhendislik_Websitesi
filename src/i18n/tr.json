@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "HAND İnşaat Mühendislik",
-    "description": "Endüstriyel yapılar, mühendislik taahhüdü ve uluslararası tedarik alanında güvenilir kurumsal çözüm ortağınız."
+    "description": "Uçtan uca mekanik tesisat, kazan dairesi kurulumu, yerden ısıtma, sıhhi/doğalgaz tesisatı, yangın sprinkler ve havalandırma çözümleri."
   },
   "common": {
     "brandName": "HAND İnşaat Mühendislik",
@@ -35,19 +35,19 @@
     "hero": {
       "slides": [
         {
-          "eyebrow": "İnşaat ve Mühendislik",
-          "heading": "Zamansız yapılar, disiplinli mühendislik çözümleri",
-          "summary": "Endüstriyel tesisler, yüksek açıklıklı yapılar ve anahtar teslim taahhüt projelerinde güvenilir kurumsal ortak."
+          "eyebrow": "Mekanik Tesisat ve Mühendislik",
+          "heading": "Uçtan uca mekanik tesisat, ısıtma ve havalandırma çözümleri",
+          "summary": "Kazan dairesi kurulumu, kaskad sistemler, doğalgaz ve periyodik bakım-servis hizmetlerinde disiplinli mühendislik."
         },
         {
-          "eyebrow": "Endüstriyel Taahhüt",
-          "heading": "Üretim ve lojistik altyapılarında yüksek dayanım",
-          "summary": "Saha güvenliği, takvim disiplini ve teknik standartlara tam uyumla ölçeklenebilir tesisler teslim ediyoruz."
+          "eyebrow": "Isıtma, Sıhhi ve Atık Su",
+          "heading": "Konut ve ticari yapılarda verimli altyapı uygulamaları",
+          "summary": "Yerden ısıtma, sıhhi tesisat, atık su (pis su) ve debi ayarlı kollektör sistemlerinde temiz saha işçiliği."
         },
         {
-          "eyebrow": "Uluslararası Tedarik",
-          "heading": "Sınır aşan malzeme ve ekipman tedarik gücü",
-          "summary": "Yapı malzemeleri ve mekanik sistemlerde küresel üretici ağımızı proje takviminizle uyumlu yönetiyoruz."
+          "eyebrow": "Yangın, Havalandırma ve Dış Ticaret",
+          "heading": "BIM koordinasyonlu sistemler ve güvenilir ekipman tedariki",
+          "summary": "Havalandırma ve yangın sprinkler tesisatlarını uluslararası tedarik gücümüzle tek elden yönetiyoruz."
         }
       ],
       "primaryCta": "Projeleri İncele",
@@ -64,8 +64,8 @@
     },
     "about": {
       "eyebrow": "Kurumsal Yaklaşım",
-      "heading": "Kalıcı yapısal değer, ölçülebilir mühendislik kalitesi",
-      "body": "HAND İnşaat Mühendislik olarak üst yapı, mekanik taahhüt ve dış ticaret süreçlerini tek bir sorumluluk disiplini altında yürütüyoruz. Her projede teknik doğruluk, şeffaf bütçe yönetimi ve zamanında teslim önceliğimizdir.",
+      "heading": "Uçtan uca mekanik tesisat, ölçülebilir mühendislik kalitesi",
+      "body": "HAND İnşaat Mühendislik olarak kazan dairesi kurulumundan yerden ısıtmaya, sıhhi/atık su ve doğalgaz tesisatından yangın sprinkler ve havalandırma sistemlerine kadar tüm mekanik süreçleri tek çatı altında yürütüyoruz. Uluslararası tedarik ve dış ticaret gücümüzle projelerinize kesintisiz destek sağlıyoruz.",
       "principles": [
         {
           "title": "Teknik Disiplin",
@@ -92,6 +92,13 @@
       "heading": "Seçilmiş mühendislik ve yapı referansları",
       "cta": "Tüm Projeleri Gör",
       "viewDetail": "Detayları İncele"
+    },
+    "fieldReels": {
+      "eyebrow": "Sahadan Uygulamalar",
+      "heading": "Mekanik tesisat ve 3D MEP videoları",
+      "summary": "Aktif saha montajlarımızdan yerden ısıtma, kollektör, temiz su dağıtımı ve 3D BIM koordinasyon kesitleri.",
+      "playLabel": "Videoyu oynat",
+      "closeLabel": "Videoyu kapat"
     },
     "foreignTrade": {
       "eyebrow": "Dış Ticaret Ağı",
@@ -128,8 +135,8 @@
   },
   "servicesPage": {
     "eyebrow": "Faaliyet Alanları",
-    "title": "Uçtan uca mühendislik, taahhüt ve tedarik",
-    "description": "Her disiplini proje hedefleri ve uluslararası teknik standartlarla uyumlu biçimde yönetiyoruz."
+    "title": "Uçtan uca mekanik tesisat, ısıtma ve havalandırma",
+    "description": "Kazan dairesi, yerden ısıtma, sıhhi/atık su, doğalgaz, yangın sprinkler, havalandırma ve uluslararası tedarik çözümlerimiz."
   },
   "foreignTradePage": {
     "eyebrow": "Dış Ticaret",

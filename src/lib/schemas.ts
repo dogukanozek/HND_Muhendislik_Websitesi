@@ -84,6 +84,15 @@ export const serviceSchema = z.object({
   isSample: z.boolean(),
 });
 
+export const fieldVideoSchema = z.object({
+  id: z.string().trim().min(1),
+  src: z.string().regex(/^\/videos\/[a-z0-9/_-]+\.mp4$/),
+  poster: imagePathSchema,
+  category: localizedStringSchema,
+  title: localizedStringSchema,
+  caption: localizedStringSchema,
+});
+
 export const contactFormSchema = z.object({
   name: z.string().trim().min(2).max(100),
   company: z.string().trim().max(120).optional().or(z.literal('')),
@@ -100,4 +109,5 @@ export type ProjectCategory = z.infer<typeof projectCategorySchema>;
 export type CompanyInfo = z.infer<typeof companyInfoSchema>;
 export type Project = z.infer<typeof projectSchema>;
 export type Service = z.infer<typeof serviceSchema>;
+export type FieldVideoItem = z.infer<typeof fieldVideoSchema>;
 export type ContactFormInput = z.infer<typeof contactFormSchema>;

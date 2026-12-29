@@ -1,12 +1,19 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { AboutSplit } from '@/components/sections/AboutSplit';
 import { FeaturedProjects } from '@/components/sections/FeaturedProjects';
+import { FieldReels } from '@/components/sections/FieldReels';
 import { ForeignTradeBand } from '@/components/sections/ForeignTradeBand';
 import { Hero } from '@/components/sections/Hero';
 import { ServicesGrid } from '@/components/sections/ServicesGrid';
 import { StatsBand } from '@/components/sections/StatsBand';
 import type { Locale } from '@/i18n/routing';
-import { getCompanyInfo, getFeaturedProjects, getProjects, getServices } from '@/lib/content';
+import {
+  getCompanyInfo,
+  getFeaturedProjects,
+  getFieldVideos,
+  getProjects,
+  getServices,
+} from '@/lib/content';
 import { buildPageMetadata } from '@/lib/seo';
 
 export async function generateMetadata({
@@ -35,11 +42,12 @@ export default async function HomePage({
   const resolvedLocale = locale as Locale;
   setRequestLocale(resolvedLocale);
 
-  const [company, services, projects, featuredProjects] = await Promise.all([
+  const [company, services, projects, featuredProjects, fieldVideos] = await Promise.all([
     getCompanyInfo(),
     getServices(),
     getProjects(),
     getFeaturedProjects(),
+    getFieldVideos(),
   ]);
 
   const currentYear = new Date().getFullYear();
@@ -59,6 +67,7 @@ export default async function HomePage({
       <AboutSplit />
       <ServicesGrid locale={resolvedLocale} services={services} />
       <FeaturedProjects locale={resolvedLocale} projects={featuredProjects} />
+      <FieldReels locale={resolvedLocale} videos={fieldVideos} />
       <ForeignTradeBand />
     </>
   );

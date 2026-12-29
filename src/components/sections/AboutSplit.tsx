@@ -22,7 +22,7 @@ export function AboutSplit() {
           <Reveal className="lg:col-span-5">
             <div className="relative aspect-[3/4] w-full overflow-hidden border border-border-subtle bg-brand-navy-soft">
               <Image
-                src="/images/sample/about-engineering.webp"
+                src="/images/media/manifold-cabinet-vertical.webp"
                 alt={t('heading')}
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"

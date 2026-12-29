@@ -10,9 +10,9 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { Link } from '@/i18n/navigation';
 
 const HERO_IMAGES = [
-  '/images/sample/hero-industrial.webp',
-  '/images/sample/project-industrial-plant.webp',
-  '/images/sample/project-office-campus.webp',
+  '/images/media/cascade-boiler-room-1.webp',
+  '/images/media/industrial-twin-boilers.webp',
+  '/images/media/cascade-boiler-room-2.webp',
 ] as const;
 
 const SLIDE_INTERVAL_MS = 7000;

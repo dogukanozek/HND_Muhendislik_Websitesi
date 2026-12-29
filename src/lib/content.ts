@@ -1,13 +1,16 @@
 import { companyData } from '@/data/company';
+import { fieldVideosData } from '@/data/field-videos';
 import { projectsData } from '@/data/projects';
 import { servicesData } from '@/data/services';
 import { isStrictNoSample } from './env';
 import {
   companyInfoSchema,
+  fieldVideoSchema,
   MAX_FEATURED_PROJECTS,
   projectSchema,
   serviceSchema,
   type CompanyInfo,
+  type FieldVideoItem,
   type Project,
   type Service,
 } from './schemas';
@@ -82,6 +85,10 @@ export async function getServices(env: NodeJS.ProcessEnv = process.env): Promise
   assertNoSampleRecords('services', containsSample, env);
 
   return [...parsed].sort((a, b) => a.order - b.order);
+}
+
+export async function getFieldVideos(): Promise<FieldVideoItem[]> {
+  return fieldVideoSchema.array().parse(fieldVideosData);
 }
 
 export async function hasSampleContent(env: NodeJS.ProcessEnv = process.env): Promise<boolean> {

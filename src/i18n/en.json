@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "HAND Construction & Engineering",
-    "description": "Your reliable corporate partner in industrial structures, engineering contracting, and international procurement."
+    "description": "End-to-end mechanical contracting, boiler room installations, underfloor heating, gas, plumbing, fire sprinkler, and HVAC solutions."
   },
   "common": {
     "brandName": "HAND Construction & Engineering",
@@ -35,19 +35,19 @@
     "hero": {
       "slides": [
         {
-          "eyebrow": "Construction & Engineering",
-          "heading": "Timeless structures, disciplined engineering solutions",
-          "summary": "A dependable corporate partner for industrial facilities, wide-span structures, and turnkey contracting."
+          "eyebrow": "Mechanical Contracting & Engineering",
+          "heading": "End-to-end mechanical, heating, and ventilation solutions",
+          "summary": "Disciplined engineering for boiler room installations, cascade systems, natural gas piping, and maintenance services."
         },
         {
-          "eyebrow": "Industrial Contracting",
-          "heading": "High-resilience production and logistics infrastructure",
-          "summary": "We deliver scalable facilities with strict site safety, schedule discipline, and technical compliance."
+          "eyebrow": "Heating, Plumbing & Drainage",
+          "heading": "High-efficiency infrastructure for residential and commercial sites",
+          "summary": "Precision workmanship across underfloor heating, sanitary plumbing, drainage, and flow-balanced manifolds."
         },
         {
-          "eyebrow": "International Procurement",
-          "heading": "Cross-border materials and equipment supply",
-          "summary": "We coordinate global manufacturers and technical logistics in lockstep with your project schedule."
+          "eyebrow": "Fire, HVAC & Foreign Trade",
+          "heading": "BIM-coordinated systems and reliable equipment sourcing",
+          "summary": "We deliver ventilation and fire sprinkler installations backed by our international procurement network."
         }
       ],
       "primaryCta": "Explore Projects",
@@ -64,8 +64,8 @@
     },
     "about": {
       "eyebrow": "Corporate Approach",
-      "heading": "Enduring structural value, measurable engineering quality",
-      "body": "At HAND Construction & Engineering, we manage superstructure works, mechanical contracting, and foreign trade procurement under a single disciplined mandate. Technical accuracy, transparent budgeting, and punctual delivery guide every engagement.",
+      "heading": "End-to-end mechanical contracting, measurable quality",
+      "body": "At HAND Construction & Engineering, we deliver boiler room installations, underfloor heating, sanitary and drainage plumbing, natural gas piping, fire sprinkler, and ventilation systems under one disciplined mandate — backed by our international procurement and foreign trade capability.",
       "principles": [
         {
           "title": "Technical Discipline",
@@ -92,6 +92,13 @@
       "heading": "Selected engineering and construction references",
       "cta": "View All Projects",
       "viewDetail": "View Details"
+    },
+    "fieldReels": {
+      "eyebrow": "Field Applications",
+      "heading": "Mechanical installation & 3D MEP reels",
+      "summary": "Highlights from our active sites covering underfloor heating, manifold assembly, supply piping, and 3D BIM coordination.",
+      "playLabel": "Play video",
+      "closeLabel": "Close video"
     },
     "foreignTrade": {
       "eyebrow": "Foreign Trade Network",
@@ -128,8 +135,8 @@
   },
   "servicesPage": {
     "eyebrow": "Services",
-    "title": "End-to-end engineering, contracting, and procurement",
-    "description": "Every discipline is executed in strict alignment with project objectives and international standards."
+    "title": "End-to-end mechanical, heating & ventilation solutions",
+    "description": "Boiler rooms, underfloor heating, plumbing/drainage, natural gas, fire sprinkler, HVAC, and international procurement."
   },
   "foreignTradePage": {
     "eyebrow": "Foreign Trade",

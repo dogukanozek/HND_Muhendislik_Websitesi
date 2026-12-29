@@ -34,9 +34,9 @@ describe('content adapter', () => {
   });
 
   it('returns matching project by slug and null when missing', async () => {
-    const found = await getProjectBySlug('marmara-logistics-hub', previewEnv);
+    const found = await getProjectBySlug('kaskad-kazan-dairesi-kurulumu', previewEnv);
     expect(found).not.toBeNull();
-    expect(found?.slug).toBe('marmara-logistics-hub');
+    expect(found?.slug).toBe('kaskad-kazan-dairesi-kurulumu');
 
     const missing = await getProjectBySlug('non-existent-project', previewEnv);
     expect(missing).toBeNull();

@@ -29,7 +29,7 @@ describe('Hero', () => {
     );
 
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
-      'Timeless structures, disciplined engineering solutions',
+      'End-to-end mechanical, heating, and ventilation solutions',
     );
     expect(screen.getByText('01')).toBeInTheDocument();
     expect(screen.getByText('03')).toBeInTheDocument();
