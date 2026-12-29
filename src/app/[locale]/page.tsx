@@ -4,6 +4,7 @@ import { FeaturedProjects } from '@/components/sections/FeaturedProjects';
 import { FieldReels } from '@/components/sections/FieldReels';
 import { ForeignTradeBand } from '@/components/sections/ForeignTradeBand';
 import { Hero } from '@/components/sections/Hero';
+import { IntroVideoModal } from '@/components/sections/IntroVideoModal';
 import { ServicesGrid } from '@/components/sections/ServicesGrid';
 import { StatsBand } from '@/components/sections/StatsBand';
 import type { Locale } from '@/i18n/routing';
@@ -42,13 +43,16 @@ export default async function HomePage({
   const resolvedLocale = locale as Locale;
   setRequestLocale(resolvedLocale);
 
-  const [company, services, projects, featuredProjects, fieldVideos] = await Promise.all([
+  const [company, services, projects, featuredProjects, fieldVideos, tIntro] = await Promise.all([
     getCompanyInfo(),
     getServices(),
     getProjects(),
     getFeaturedProjects(),
     getFieldVideos(),
+    getTranslations({ locale: resolvedLocale, namespace: 'home.introModal' }),
   ]);
+
+  const introVideo = fieldVideos.find((video) => video.id === 'vid-bim-mep') ?? fieldVideos[0];
 
   const currentYear = new Date().getFullYear();
   const experienceYears = Math.max(1, currentYear - company.foundedYear);
@@ -56,6 +60,13 @@ export default async function HomePage({
 
   return (
     <>
+      {introVideo && (
+        <IntroVideoModal
+          src={introVideo.src}
+          poster={introVideo.poster}
+          title={tIntro('title')}
+        />
+      )}
       <Hero />
       <StatsBand
         locale={resolvedLocale}

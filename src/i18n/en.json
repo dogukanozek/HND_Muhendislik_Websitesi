@@ -100,6 +100,12 @@
       "playLabel": "Play video",
       "closeLabel": "Close video"
     },
+    "introModal": {
+      "eyebrow": "Showcase • 3D BIM / MEP",
+      "title": "HAND Construction & Engineering — Mechanical Systems",
+      "closeLabel": "Close intro video",
+      "skipLabel": "Enter Site"
+    },
     "foreignTrade": {
       "eyebrow": "Foreign Trade Network",
       "heading": "Istanbul-based international procurement and export coordination",

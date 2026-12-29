@@ -100,6 +100,12 @@
       "playLabel": "Videoyu oynat",
       "closeLabel": "Videoyu kapat"
     },
+    "introModal": {
+      "eyebrow": "Tanıtım • 3D BIM / MEP",
+      "title": "HAND İnşaat Mühendislik — Mekanik Sistemler",
+      "closeLabel": "Tanıtım videosunu kapat",
+      "skipLabel": "Siteye Geç"
+    },
     "foreignTrade": {
       "eyebrow": "Dış Ticaret Ağı",
       "heading": "İstanbul merkezli uluslararası tedarik ve ihracat koordinasyonu",
