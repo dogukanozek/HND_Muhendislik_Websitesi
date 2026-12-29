@@ -7,6 +7,7 @@ import { Hero } from '@/components/sections/Hero';
 import { IntroVideoModal } from '@/components/sections/IntroVideoModal';
 import { ServicesGrid } from '@/components/sections/ServicesGrid';
 import { StatsBand } from '@/components/sections/StatsBand';
+import { SuppliersSection } from '@/components/sections/SuppliersSection';
 import type { Locale } from '@/i18n/routing';
 import {
   getCompanyInfo,
@@ -14,6 +15,7 @@ import {
   getFieldVideos,
   getProjects,
   getServices,
+  getSuppliers,
 } from '@/lib/content';
 import { buildPageMetadata } from '@/lib/seo';
 
@@ -43,14 +45,16 @@ export default async function HomePage({
   const resolvedLocale = locale as Locale;
   setRequestLocale(resolvedLocale);
 
-  const [company, services, projects, featuredProjects, fieldVideos, tIntro] = await Promise.all([
-    getCompanyInfo(),
-    getServices(),
-    getProjects(),
-    getFeaturedProjects(),
-    getFieldVideos(),
-    getTranslations({ locale: resolvedLocale, namespace: 'home.introModal' }),
-  ]);
+  const [company, services, projects, featuredProjects, fieldVideos, suppliers, tIntro] =
+    await Promise.all([
+      getCompanyInfo(),
+      getServices(),
+      getProjects(),
+      getFeaturedProjects(),
+      getFieldVideos(),
+      getSuppliers(),
+      getTranslations({ locale: resolvedLocale, namespace: 'home.introModal' }),
+    ]);
 
   const introVideo = fieldVideos.find((video) => video.id === 'vid-bim-mep') ?? fieldVideos[0];
 
@@ -79,6 +83,7 @@ export default async function HomePage({
       <ServicesGrid locale={resolvedLocale} services={services} />
       <FeaturedProjects locale={resolvedLocale} projects={featuredProjects} />
       <FieldReels locale={resolvedLocale} videos={fieldVideos} />
+      <SuppliersSection locale={resolvedLocale} suppliers={suppliers} />
       <ForeignTradeBand />
     </>
   );

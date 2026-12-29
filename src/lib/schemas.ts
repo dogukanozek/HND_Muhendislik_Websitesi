@@ -93,6 +93,13 @@ export const fieldVideoSchema = z.object({
   caption: localizedStringSchema,
 });
 
+export const supplierSchema = z.object({
+  id: z.string().trim().min(1),
+  name: z.string().trim().min(1),
+  specialty: localizedStringSchema,
+  accentColor: z.string().trim().min(1),
+});
+
 export const contactFormSchema = z.object({
   name: z.string().trim().min(2).max(100),
   company: z.string().trim().max(120).optional().or(z.literal('')),
@@ -110,4 +117,5 @@ export type CompanyInfo = z.infer<typeof companyInfoSchema>;
 export type Project = z.infer<typeof projectSchema>;
 export type Service = z.infer<typeof serviceSchema>;
 export type FieldVideoItem = z.infer<typeof fieldVideoSchema>;
+export type Supplier = z.infer<typeof supplierSchema>;
 export type ContactFormInput = z.infer<typeof contactFormSchema>;

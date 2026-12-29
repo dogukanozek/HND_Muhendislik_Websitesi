@@ -2,6 +2,7 @@ import { companyData } from '@/data/company';
 import { fieldVideosData } from '@/data/field-videos';
 import { projectsData } from '@/data/projects';
 import { servicesData } from '@/data/services';
+import { suppliersData } from '@/data/suppliers';
 import { isStrictNoSample } from './env';
 import {
   companyInfoSchema,
@@ -9,10 +10,12 @@ import {
   MAX_FEATURED_PROJECTS,
   projectSchema,
   serviceSchema,
+  supplierSchema,
   type CompanyInfo,
   type FieldVideoItem,
   type Project,
   type Service,
+  type Supplier,
 } from './schemas';
 
 export class SampleContentError extends Error {
@@ -89,6 +92,10 @@ export async function getServices(env: NodeJS.ProcessEnv = process.env): Promise
 
 export async function getFieldVideos(): Promise<FieldVideoItem[]> {
   return fieldVideoSchema.array().parse(fieldVideosData);
+}
+
+export async function getSuppliers(): Promise<Supplier[]> {
+  return supplierSchema.array().parse(suppliersData);
 }
 
 export async function hasSampleContent(env: NodeJS.ProcessEnv = process.env): Promise<boolean> {
